@@ -1,6 +1,6 @@
 # Overview
 
-> ⚠️ **Sample.** An AI-generated demo of [LLM Wiki Newsroom](https://github.com/alfadur7/llm-wiki-newsroom) — the "open source AI" topic is just the example corpus. [What is this?](https://github.com/alfadur7/llm-wiki-newsroom)
+> ⚠️ **Sample.** An AI-generated demo of [LLM Wiki Newsroom](https://github.com/alfadur7/llm-wiki-newsroom) — the "open source AI" topic is just the example corpus.
 
 <!-- AUTO:STATS BEGIN -->
 This wiki is a knowledge base comprising **4 source documents** (2024~2025), **5 entities**, **6 concepts**, **3 field overviews**, **1 analysis reports**, **0 associative trails**, and **0 timelines**.

@@ -1,6 +1,6 @@
 # Contradictions by Topic
 
-> ⚠️ **Sample.** An AI-generated demo of [LLM Wiki Newsroom](https://github.com/alfadur7/llm-wiki-newsroom) — the "open source AI" topic is just the example corpus. [What is this?](https://github.com/alfadur7/llm-wiki-newsroom)
+> ⚠️ **Sample.** An AI-generated demo of [LLM Wiki Newsroom](https://github.com/alfadur7/llm-wiki-newsroom) — the "open source AI" topic is just the example corpus.
 
 A Layer 2-4 conflict-axis survey classifying the **1 source-to-source contradiction** accumulated in the wiki into 1 topic cluster plus a residual fragmentary bucket. The deep analysis of each topic lives in `wiki/contradictions/<topic>.md` (linked below); the raw individual-issue DB is `wiki/contradictions/_contradictions.json` (auto-generated — the classifier assigns `type`, `type_score`, and `evidence_strength`). The drill-down entry point is [index](Home).
 
