@@ -1,8 +1,8 @@
 # Wiki Index
 
-> ⚠️ **Sample.** A small knowledge base mapping the debate over what "open source" should mean for AI (the example corpus shipped in this repo — kept deliberately small so the whole thing is readable end-to-end).
-
-This file is auto-generated and updated.
+> **👋 First time here?** This isn't a hand-written encyclopedia — it's a **live sample built by AI**. Every page here was generated and is kept up to date by [**LLM Wiki Newsroom**](https://github.com/alfadur7/llm-wiki-newsroom), an open-source framework where a team of AI agents reads source documents and organizes them into a cross-referenced wiki.
+>
+> The subject — *what "open source" should mean for AI* — is just the **example corpus** that ships with the project, kept small enough to read end-to-end. The framework is domain-agnostic: point it at your own documents and it builds a wiki like this one. **[→ What is this project?](https://github.com/alfadur7/llm-wiki-newsroom)**
 
 ## Overview
 - [Overview](overview) — wiki-wide view along the landscape axis
