@@ -10,5 +10,5 @@ Mozilla is the nonprofit-backed technology organization that publicly endorsed t
 - [OpenSourceInitiative](OpenSourceInitiative) — the body whose definition Mozilla endorses
 - [OpenSourceAI](OpenSourceAI) — the definition Mozilla champions
 - [OpenWashing](OpenWashing) — the practice Mozilla says the definition helps combat
-- [TrainingData](TrainingData) — the area Mozilla concedes needs refinement
+- [TrainingData](TrainingData) — the aspect Mozilla acknowledges some disagree with
 

@@ -4,7 +4,7 @@
 
 ## Overview
 
-On 2024-10-28 the [OpenSourceInitiative](OpenSourceInitiative) released the [Open Source AI Definition](OpenSourceAI) (OSAID) 1.0, the first attempt to settle what "open source" means once a system is a trained model rather than software alone. The definition is deliberately binary: a system either grants the four freedoms — to use, study, modify, and share for any purpose without permission — or it does not. To qualify, a release must provide three components: data information, complete source code, and model parameters. OSI validated a short list of compliant models (Pythia, OLMo, Amber, CrystalCoder, T5) and judged [Meta](Meta)'s Llama non-compliant.
+On 2024-10-28 the [OpenSourceInitiative](OpenSourceInitiative) released the [Open Source AI Definition](OpenSourceAI) (OSAID) 1.0, the first attempt to settle what "open source" means once a system is a trained model rather than software alone. The definition is deliberately binary: a system either grants the four freedoms — to use, study, modify, and share for any purpose without permission — or it does not. To qualify, a release must provide three components: data information, complete source code, and model parameters. OSI validated a short list of compliant models (Pythia, OLMo, Amber, CrystalCoder, T5) and judged [Meta](Meta)'s Llama 2 non-compliant.
 
 The definition matters because traditional software licenses never anticipated [TrainingData](TrainingData), weights, and the cost of reproducing a model from scratch. OSI frames a clear binary standard as the precondition for two things its leadership cares about: informing regulators who increasingly write "open source" into law, and curbing [OpenWashing](OpenWashing), the practice of claiming the open-source brand while withholding components. The 4 source pages in this cluster are dominated by `[fact]`- and `[analysis]`-grade claims, with [OpenSourceInitiative](OpenSourceInitiative) as the recurring claimant on the definitional side.
 
@@ -14,23 +14,27 @@ The cluster therefore organizes around one tension axis: **a workable binary sta
 
 ## Recent Changes
 
-- 2024-12-05 — Coverage rounds up the growing criticism of the OSAID over its omission of open training data, with [FreeSoftwareFoundation](FreeSoftwareFoundation) figures leading the dissent.
+- 2024-12-05 — Coverage rounds up the growing criticism of the OSAID over its omission of open training data, with critics from Debian, the Software Freedom Conservancy, and OSI's own co-founder leading the dissent.
 - 2024-10-28 — [OpenSourceInitiative](OpenSourceInitiative) publishes OSAID 1.0 and the validated-model list; [Mozilla](Mozilla) endorses it the same day.
-- Stable period since: no new material has entered this cluster in the months following the launch debate.
+- Stable period since: no new material has entered this cluster since 2024-12-05 — roughly 19 months as of 2026-07-19, during which this corpus records no outcome for the board-repeal campaign.
 
 ## Key Entities & Concepts
 
-The cluster splits into three roles. The **standard-setter** is [OpenSourceInitiative](OpenSourceInitiative), author and steward of the OSAID. The **endorser** wing is led by [Mozilla](Mozilla), which frames openness as an AI-safety precondition and defends the data-information requirement as already stricter than most releases. The **dissenter** is the [FreeSoftwareFoundation](FreeSoftwareFoundation), building a stricter open-data alternative. The two anchor concepts are [OpenSourceAI](OpenSourceAI) (the definition itself) and [TrainingData](TrainingData) (the component the camps fight over); [OpenWashing](OpenWashing) is the practice the definition is meant to constrain.
+The cluster splits into three roles. The **standard-setter** is [OpenSourceInitiative](OpenSourceInitiative), author and steward of the OSAID. The **endorser** wing is led by [Mozilla](Mozilla), which frames openness as an AI-safety precondition and defends the data-information requirement as already stricter than most releases. The **dissenter** wing is anchored by the [FreeSoftwareFoundation](FreeSoftwareFoundation), building a stricter open-data alternative, with critics from Debian and the Software Freedom Conservancy alongside it. The two anchor concepts are [OpenSourceAI](OpenSourceAI) (the definition itself) and [TrainingData](TrainingData) (the component the camps fight over); [OpenWashing](OpenWashing) is the practice the definition is meant to constrain.
 
 ## Subtopics
 
 The **data-information compromise** is the heart of the cluster. OSAID requires enough detail to recreate a substantially equivalent system rather than the raw [TrainingData](TrainingData), a deliberate concession to fields like medical AI where datasets cannot be legally shared. Endorsers read this as pragmatic; the [FreeSoftwareFoundation](FreeSoftwareFoundation) reads it as fatal, holding that data and processing scripts must respect the four freedoms or the model is not free. This axis is analysed in depth in [the open-training-data dispute](open-training-data-requirement).
 
+Yet the endorser position is not static acceptance. [Mozilla](Mozilla) backs the standard as "an important step forward" while acknowledging some disagree with aspects such as its training-data treatment, and that "the definition will need refinement over time" ([its endorsement post](mozilla-celebrates-osaid)). Having convened experts with EleutherAI on open-dataset norms, its [forecast]-grade intent is to raise the data bar over time.
+
+Critics reject the refinement-over-time framing: they hold the data omission is disqualifying now, not a defect to be fixed later. A companion analysis, [what clears every camp's bar](open-source-ai-every-camp-standard), finds no model documented as clearing both bars: open-data releases exist, but none is tied to a validated model, and the corpus never addresses processing scripts or data licenses.
+
 The **binary-vs-spectrum question** is the second axis. [OpenSourceAI](OpenSourceAI) is intentionally all-or-nothing so that regulators and civil society can tell genuinely open systems from marketing, and so [OpenWashing](OpenWashing) has a clear line to fall on the wrong side of. Critics counter that a binary that admits data-less models simply moves the open-washing line rather than removing it.
 
-- **Procedural legitimacy** — the OSAID was approved by OSI's 10-person board rather than a full membership vote, which critics including OSI co-founder Bruce Perens cite when arguing the standard lacks community mandate.
-- **Validation as enforcement** — by publishing a compliant list (Pythia, OLMo, Amber, CrystalCoder, T5) and a non-compliant verdict on [Meta](Meta)'s Llama, OSI turned the definition into a working test rather than an abstract principle.
-- **Proof-of-viability models** — fully open-data releases such as OLMo (AI2) and Pythia (EleutherAI) are offered as evidence the open-data path is achievable, undercutting the "niche-only" defense.
+- **Procedural legitimacy** — the OSAID was approved by OSI's 10-person board rather than a full membership vote, which Debian developer Sam Johnston cites when arguing the standard lacks community mandate.
+- **Validation as enforcement** — by publishing a compliant list (Pythia, OLMo, Amber, CrystalCoder, T5) and a non-compliant verdict on [Meta](Meta)'s Llama 2, OSI turned the definition into a working test rather than an abstract principle.
+- **Proof-of-viability models** — Pleias's fully open dataset, Ai2's open-training-data LLMs, and AMD's "fully open" 1B models are offered as evidence the open-data path is achievable, undercutting the "niche-only" defense. None is tied to the OSAID-validated OLMo specifically. OSAID validation does not itself establish open data: the definition requires data *information*, not the dataset.
 
 ## Key Trends & Figures
 
@@ -40,7 +44,7 @@ The **binary-vs-spectrum question** is the second axis. [OpenSourceAI](OpenSourc
 
 **Compliance verdicts**
 - Validated as compliant: Pythia, OLMo, Amber, CrystalCoder, T5.
-- Judged non-compliant: [Meta](Meta)'s Llama, for missing components and conflicting license terms.
+- Judged non-compliant: [Meta](Meta)'s Llama 2, alongside Grok, Phi-2, and Mixtral, for missing components and conflicting license terms.
 
 **Governance signals**
 - Approved by a 10-person board rather than full membership.
@@ -60,8 +64,8 @@ The **binary-vs-spectrum question** is the second axis. [OpenSourceAI](OpenSourc
 - [Mozilla](Mozilla)
 
 **Concepts** (2)
-- [TrainingData](TrainingData)
 - [OpenSourceAI](OpenSourceAI)
+- [TrainingData](TrainingData)
 <!-- AUTO:MEMBERS END -->
 
 <!-- AUTO:SOURCES BEGIN -->

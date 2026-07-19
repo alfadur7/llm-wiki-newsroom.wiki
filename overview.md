@@ -14,16 +14,16 @@ This wiki maps the debate over what "open source" should mean for AI systems. Th
 
 - 2025-05-19 — A legal primer frames the open-weights middle ground against the strict definition, using [DeepSeek](DeepSeek) R1 as its leading example.
 - 2025-01 — [DeepSeek](DeepSeek) releases R1 with MIT-licensed weights but withheld training data, the defining open-weights case.
-- 2024-12-05 — Criticism of the definition's omission of open training data is rounded up, led by the [FreeSoftwareFoundation](FreeSoftwareFoundation) and OSI co-founder Bruce Perens.
-- 2024-10-28 — The [OpenSourceInitiative](OpenSourceInitiative) releases the Open Source AI Definition 1.0; [Mozilla](Mozilla) endorses it the same day, and [Meta](Meta)'s Llama is judged non-compliant.
+- 2024-12-05 — Criticism of the definition's omission of open training data is rounded up, led by critics from Debian, the Software Freedom Conservancy, and OSI co-founder Bruce Perens, with the [FreeSoftwareFoundation](FreeSoftwareFoundation) anchoring the position.
+- 2024-10-28 — The [OpenSourceInitiative](OpenSourceInitiative) releases the Open Source AI Definition 1.0; [Mozilla](Mozilla) endorses it the same day, and [Meta](Meta)'s Llama 2 is judged non-compliant.
 
 ## 1. [Open-Source AI Definition](open-source-ai-definition)
 
-On 2024-10-28 the [OpenSourceInitiative](OpenSourceInitiative) released the Open Source AI Definition 1.0, the first binary standard for open AI: a system either grants the four freedoms — use, study, modify, share — or it does not, and qualifying requires data information, source code, and parameters. OSI validated Pythia, OLMo, Amber, CrystalCoder, and T5, and judged Llama non-compliant.
+On 2024-10-28 the [OpenSourceInitiative](OpenSourceInitiative) released the Open Source AI Definition 1.0, the first binary standard for open AI: a system either grants the four freedoms — use, study, modify, share — or it does not, and qualifying requires data information, source code, and parameters. OSI validated Pythia, OLMo, Amber, CrystalCoder, and T5, and judged Llama 2 non-compliant.
 
-The grouping's actors split three ways. The [OpenSourceInitiative](OpenSourceInitiative) is the standard-setter; [Mozilla](Mozilla) is the prominent endorser, framing openness as an AI-safety precondition; the [FreeSoftwareFoundation](FreeSoftwareFoundation) is the dissenter building a stricter alternative. The anchor concept is [OpenSourceAI](OpenSourceAI), and the contested component is [TrainingData](TrainingData).
+The grouping's actors split three ways. The [OpenSourceInitiative](OpenSourceInitiative) is the standard-setter; [Mozilla](Mozilla) is the prominent endorser, framing openness as an AI-safety precondition; the [FreeSoftwareFoundation](FreeSoftwareFoundation) anchors a broader critic coalition building a stricter alternative. The anchor concept is [OpenSourceAI](OpenSourceAI), and the contested component is [TrainingData](TrainingData).
 
-The central collision is whether a workable binary standard or a maximalist open-data requirement should define "open." OSI and [Mozilla](Mozilla) argue an imperfect-but-clear definition serves developers and regulators now; the [FreeSoftwareFoundation](FreeSoftwareFoundation) holds that without raw training data the label is hollow. The procedural fact that a 10-person board, not the full membership, approved the definition feeds the dispute.
+The central collision is whether a workable binary standard or a maximalist open-data requirement should define "open." OSI and [Mozilla](Mozilla) back the imperfect-but-clear definition as a workable floor — Mozilla with a stated intent to raise the data bar over time. The critics call the missing training data disqualifying now rather than a defect to refine later. The procedural fact that a 10-person board, not the full membership, approved the definition feeds the dispute.
 
 Details: [the Open-Source AI Definition field](open-source-ai-definition).
 

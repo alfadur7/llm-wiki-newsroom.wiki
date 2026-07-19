@@ -11,11 +11,14 @@ David Cassel rounds up the growing criticism of the Open Source Initiative's Ope
 - [fact] [OpenSourceInitiative](OpenSourceInitiative) — approved the OSAID through its 10-person board rather than a full membership vote
 - [analysis] [FreeSoftwareFoundation](FreeSoftwareFoundation) — holds that a machine-learning application is not free unless its [TrainingData](TrainingData) and processing scripts respect the four freedoms
 - [analysis] [OpenSourceInitiative](OpenSourceInitiative) — defends omitting full training data so that [OpenSourceAI](OpenSourceAI) can exist in fields like medical AI where data cannot be legally shared
-- [forecast] [FreeSoftwareFoundation](FreeSoftwareFoundation) — Bradley Kuhn announced a campaign to run for the OSI board on a platform to repeal the OSAID
+- [forecast] Software Freedom Conservancy — Bradley Kuhn announced a campaign to run for the OSI board on a platform to repeal the OSAID
+- [fact] Pleias — released on 2024-11-13 "the largest fully open multilingual dataset for training LLMs," over 2 trillion tokens of permissibly licensed content with provenance information
+- [fact] Ai2 — has been releasing LLMs with open training data; the report does not name which releases, and does not state that the OSAID-validated OLMo is among them
+- [fact] AMD — announced on 2024-10-31 a series of "fully open 1 billion parameter language models," open sourcing all training details; an observer rebutting the claim that there is "no good example of an open data LLM" cites this release — "AMD's OLMo" — as settling the point
 
 ## Key Quotes
 
-> "I don't think the Open Source AI Definition was a good idea at the start, and it hasn't turned out well. The plain old Open Source Definition that we've had for 26 years can be applied to AI." — [OpenSourceInitiative](OpenSourceInitiative)
+> "I don't think the Open Source AI Definition was a good idea at the start, and it hasn't turned out well. The plain old Open Source Definition that we've had for 26 years can be applied to AI." — Bruce Perens, OSI co-founder
 
 ## Connections
 

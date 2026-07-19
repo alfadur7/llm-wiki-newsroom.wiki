@@ -22,7 +22,7 @@ For the full source list see the [source catalog](catalog), or browse by cluster
 - [Free Software Foundation](FreeSoftwareFoundation) — The Free Software Foundation (FSF), founded by Richard Stallman, is the free-software body developing its own criteria for machine-learning applications as a stricter alternative to the OpenSourceInitiative's OSAID.
 - [Meta](Meta) — Meta is the technology company whose Llama model family is the most-cited example in the OpenWashing debate.
 - [Mozilla](Mozilla) — Mozilla is the nonprofit-backed technology organization that publicly endorsed the OpenSourceInitiative's Open Source AI Definition as "an important step forward." Mozilla frames openness and transparency as critical ingredients for AI safety and accountability, and its AI strategy lead Ayah Bdeir defended the OSAID's data-information requirement as going further than most proprietary or ostensibly open models do today.
-- [Open Source Initiative](OpenSourceInitiative) — The Open Source Initiative (OSI) is the nonprofit, formed in 1998, that has stewarded the Open Source Definition for software and, in October 2024, released the Open Source AI Definition (OSAID) 1.0.
+- [Open Source Initiative](OpenSourceInitiative) — The Open Source Initiative (OSI) is the nonprofit, formed in 1998, that has stewarded the Open Source Definition for software and, in 2024-10, released the Open Source AI Definition (OSAID) 1.0.
 
 ## Concepts (6)
 - [Fine-Tuning](FineTuning) — Fine-tuning adapts a pre-trained model to a specific domain or task by continuing training on additional data, modifying or adding to the model's internal weights and parameters.
@@ -33,5 +33,5 @@ For the full source list see the [source catalog](catalog), or browse by cluster
 - [Training Data](TrainingData) — Training data is the corpus a model learns from, and whether it must be released is the central dispute in the OpenSourceAI debate.
 
 ## Analyses (1)
-- [What Counts as Open Source AI Under Every Camp's Standard](open-source-ai-every-camp-standard) — To count as OpenSourceAI under *every* camp in this debate, a model has to clear the **stricter** of two bars — the open-data camp's, which strictly contains the OpenSourceInitiative's.
+- [What Counts as Open Source AI Under Every Camp's Standard](open-source-ai-every-camp-standard) — To count as OpenSourceAI under *every* camp in this debate, a model has to clear the **stricter** of two bars — the open-data camp's, which on the FreeSoftwareFoundation's stated criteria contains the OpenSourceInitiative's.
 
