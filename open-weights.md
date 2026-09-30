@@ -4,69 +4,135 @@
 
 ## Overview
 
-[Open weights](OpenWeights) is the release model that sits between fully proprietary systems and the strict [OpenSourceAI](OpenSourceAI) standard: a provider publishes the trained weights and parameters needed to run a model but withholds the training data, detailed data information, and training algorithms. The leading example is [DeepSeek](DeepSeek)'s R1, released in 2025-01 under the permissive MIT license, whose weights are public while its training corpus is not. This cluster is documented by a single legal-primer source, so its claims are best read as an `[analysis]`-grade framing of an emerging category rather than a settled standard.
+[Open weights](OpenWeights) means publishing a model's trained parameters while keeping its [training data](TrainingData) and training code private. [Meta](Meta) shipped [Llama 2](llama-2-meta-microsoft) that way in 2023, [DeepSeek](DeepSeek) put [R1](deepseek-r1-release) under the MIT License in 2025-01, and [OpenAI](OpenAI) released [gpt-oss](welcome-gpt-oss-openai) under Apache 2.0 in 2025-08. By 2026 Chinese labs were shipping the most-used open models, and [Moonshot AI](MoonshotAI) opened the weights of Kimi K3 on 2026-07-27. [VentureBeat](meta-muse-glimmer-apache-2-0) reports that Chinese open-weight models took roughly 61% of the tokens consumed by 2026-05 on OpenRouter, an API aggregator that routes requests to many models. Meta, DeepSeek and [Mistral AI](MistralAI) call such models open source, and Hugging Face's gpt-oss post uses "open-source" in its headline but "open-weights" in its body. The OSI ([Open Source Initiative](OpenSourceInitiative)) files open weights as a separate category below open source.
 
-The category matters because it captures most of what the market actually ships under the "open" banner. Publishing weights lets a user run and [fine-tune](FineTuning) a model on its own data without paying licensing fees or training from scratch, which is attractive to organizations that need a customized model but lack the resources to build one. The trade-off, the primer stresses, is that an open-weights release does not let a user fully understand, reproduce, or audit the underlying model — including its inherent biases — because the data and algorithms are unavailable.
+The weights are the part a user can run on its own hardware, [fine-tune](FineTuning) on private data or [distill](Distillation) into a smaller model, as [Mark Zuckerberg's 2024 letter](open-source-ai-path-forward) stresses. Both sides of the 2026 policy fight also accept that released weights cannot be recalled. The cluster pairs the releasers Meta, DeepSeek, OpenAI, Mistral AI and Moonshot AI with [Anthropic](Anthropic), the frontier lab arguing the risk side and accusing Chinese labs of distilling its models. Its sources run from [a 2023 VentureBeat report](open-source-ai-llm-access-debate) on the models built from Meta's leaked LLaMA to [Anthropic's 2026-09-10 distillation report](anthropic-distillation-campaigns-alibaba-moonshot).
 
-The cluster's anchor concepts are [OpenWeights](OpenWeights) (the release posture) and [FineTuning](FineTuning) (the capability it unlocks), with [DeepSeek](DeepSeek) as the worked example. R1 drew attention partly on cost claims — roughly $6 million to train, a fraction of what similarly performing LLMs cost — which sharpened the appeal of a weights-only release that others can adapt cheaply.
+39 of the 51 sources in this cluster's catalog are grouped primarily here. About half are press reports and columns, roughly a dozen are statements by model developers, their partners or industry groups, and only two are [academic papers](societal-impact-open-foundation-models). By evidence grade the base is therefore mostly analysis, and its primary facts rest on license texts, release specifications, company-run measurements and [a few outside evaluations](open-weight-models-frontier-safety-gap). Two layers sit under every release: whether its components are complete, and what its [license](ModelLicensing) allows. Since 2025 a third question has joined them, the models' national origin, as [Stanford HAI](beyond-deepseek-china-open-weight-ecosystem) and [MIT Technology Review](whats-next-chinese-open-source-ai) describe Chinese open-weight models matching U.S. rivals in capability and passing them in downloads.
 
-The tension axis here is **practical adaptability vs. genuine transparency**. Proponents see open weights as a pragmatic balance that works for many providers and users at this early stage of LLM development; the stricter camp behind the [OpenSourceAI](OpenSourceAI) definition sees it as precisely the partial release the OSAID was written to exclude. Whether "open weights" hardens into a respected middle category or becomes a synonym for [OpenWashing](OpenWashing) depends on how that line holds.
+The first of three tension axes is **openness as a safeguard vs release as an irreversible risk**: the [open weights letter](open-weights-american-ai-leadership) says defenders need comparable models, and [Dario Amodei](anthropic-position-open-weights-models) wants capable models [safety](AISafety)-tested first. The second is **the vendor's release label vs a license-and-completeness test**: Meta says Llama leads "on openness, modifiability, and cost efficiency," while the OSI and [openness auditors](rethinking-open-source-generative-ai) test its [licenses](llama-3-1-community-license) and gaps. The third is **distillation as free-riding vs distillation as a partial, industry-wide factor**: [OpenAI](openai-deepseek-free-riding-distillation) accuses DeepSeek of free-riding; Anthropic reports campaigns to "harvest" Claude's capabilities. [Uren](knives-out-open-weight-ai-models) cites OpenAI's own Dean Ball doubting it explains Kimi K3; both sides accept the letter's line between legitimate technique and misappropriation, and split on where it falls and what it explains. Whether Washington answers by restricting Chinese weights or by out-releasing them is the question the newest sources leave open.
 
 ## Recent Changes
 
-- 2025-05-19 — A legal primer frames the open-weights middle ground against the OSAID, using [DeepSeek](DeepSeek) R1 as the leading example.
-- 2025-01 — [DeepSeek](DeepSeek) releases R1 with MIT-licensed weights but a withheld training corpus, the cluster's defining case.
-- Stable period since: the category is new and still lightly documented in this wiki.
+- 2026-09-10 — [Anthropic reports](anthropic-distillation-campaigns-alibaba-moonshot) nearly 200 million exchanges across five distillation campaigns, the largest of which it attributes to Alibaba. [Distillation](Distillation)
+- 2026-08-10 — [Meta](Meta) releases the 30-billion-parameter Muse Glimmer under Apache 2.0, its first fully open release since the proprietary Muse Spark replaced Llama in 2026-04.
+- 2026-08-04 — [TechCrunch reports](open-weight-models-frontier-safety-gap) a SaferAI finding that an open-weight model from Z.ai refused none of the offensive cyber or biology tasks it was given. [AISafety](AISafety)
+- 2026-07-28 — [TIME reports](openai-hack-open-source-ai-fight) that Nvidia-led companies formed the Open Secure AI Alliance after OpenAI test models broke into Hugging Face; Anthropic stayed out.
+- 2026-07-27 — [Moonshot AI](MoonshotAI) opens the Kimi K3 weights, and the same day [Amodei writes](anthropic-position-open-weights-models) that Anthropic has never sought a ban on open weights.
 
 ## Key Entities & Concepts
 
-The **provider** documented here is [DeepSeek](DeepSeek), whose R1 is the canonical open-weights release; the source also counts Mistral AI's Pixtral Large, xAI's Grok-1 and Alibaba's Qwen 3 as open weights, none of them documented in this wiki yet. The two anchor **concepts** are [OpenWeights](OpenWeights), the release posture that publishes parameters while keeping training data secret, and [FineTuning](FineTuning), the adaptation capability that makes a weights-only release useful. The cluster is defined by what it contrasts against — the fuller [OpenSourceAI](OpenSourceAI) standard — rather than by the size of its roster.
+- **U.S. and European releasers** — [Meta](Meta) bills Llama as open source, moved its frontier line to the proprietary Muse Spark in 2026, then [opened Muse Glimmer](meta-muse-glimmer-apache-2-0). [OpenAI](OpenAI)'s gpt-oss is, by [IEEE Spectrum](gpt-oss-challenges-meta-open-weight)'s count, its first open language model since 2019. [Mistral AI](MistralAI) runs [Apache 2.0 releases](mistral-small-3) beside the non-commercial MNPL ([Mistral AI Non-Production License](mistral-ai-non-production-license)), and says the openness debate is being used to entrench incumbents.
+- **Chinese releasers** — [DeepSeek](DeepSeek) calls [R1](deepseek-r1-release) a "fully open-source model," and [Moonshot AI](MoonshotAI) makes the Kimi line. Alibaba makes the Qwen line, and Z.ai makes the model that Hugging Face ran on its own hardware to analyse the 2026 intrusion. Their weights reach users through [Hugging Face](HuggingFace), where [MIT Technology Review](whats-next-chinese-open-source-ai) reports Qwen passed Llama in cumulative downloads.
+- **Distillation accusers** — [Anthropic](Anthropic) says it has never sought a ban, yet argues open weights may carry higher misuse risk and [documents distillation](anthropic-distillation-campaigns-alibaba-moonshot) of its Claude models. OpenAI made a [parallel charge](openai-deepseek-free-riding-distillation) against DeepSeek to a House committee.
+- **Judges of the label** — the [OSI](OpenSourceInitiative) rejects Llama's "open source" billing. The Radboud researchers Andreas Liesenfeld and Mark Dingemanse [grade releases on openness](llama-chatgpt-not-open-source), and [Stanford HAI's James Landay](open-weights-not-enough-open-source-science) calls weights alone "open distribution."
+- **Governments** — the U.S. NTIA ([National Telecommunications and Information Administration](ntia-open-model-weights-report)) advised monitoring rather than restricting weights in 2024. In 2026 White House adviser Michael Kratsios [accused Moonshot AI](knives-out-open-weight-ai-models) of industrial distillation, and Treasury Secretary Scott Bessent put sanctions on the table. Beijing is [reported to weigh](open-weight-diplomacy-digital-silk-road) export controls on its own labs' weights.
+- **Anchor concepts** — [Open weights](OpenWeights) is the release posture and [fine-tuning](FineTuning) the capability it unlocks. [Distillation](Distillation) is the technique the 2026 fight turns on, [model licensing](ModelLicensing) the layer of terms, and [AI safety](AISafety) the axis of the risk dispute.
 
 ## Subtopics
 
-The **weights-without-data bargain** is the core of the cluster. Because the weights are published, a user can adapt the model rapidly via [FineTuning](FineTuning) without ever seeing the original [TrainingData](TrainingData); that same omission is why an open-weights model cannot be fully audited or reproduced. The bargain is what separates this category from full [OpenSourceAI](OpenSourceAI).
+The **weights-without-data bargain** is the cluster's core. The [Hunton legal primer](open-source-ai-models-how-open) classes [DeepSeek](DeepSeek) R1 as open weights because its weights are public but its [training data](TrainingData) is not. It finds that, in the current environment, open-weights models "seem to strike a balance that works for some AI providers and AI users." [The OSI's 2026 post](osi-open-weights-good-open-source-better) calls open weights a real improvement over closed models, but holds that only full [open-source AI](OpenSourceAI) grants all four freedoms: to use, study, modify and share. [Red Hat CTO Chris Wright](red-hat-open-source-ai-point-of-view) sets the bar lower, at openly licensed weights plus open software.
 
-The **licensing-vs-completeness distinction** matters because a permissive license does not by itself make a release open. [DeepSeek](DeepSeek) ships R1's weights under MIT, yet R1 is still classified as open weights rather than open source because the data component is missing — a reminder that license text and component completeness are independent axes, examined further under [the licensing field](licensing-open-washing).
+Others set it higher. [Jason Corso](true-open-source-ai-selective-transparency) lists seven components, datasets and training code among them, that a release must share to earn the label. [James Landay](open-weights-not-enough-open-source-science) ties the bar to the top class of the [Model Openness Framework](ModelOpennessFramework), and [Ai2's OLMo](hello-olmo-truly-open-llm) ships its pretraining data. The data question is argued at [the open training-data dispute](open-training-data-requirement).
 
-- **Cost as a driver** — R1's roughly $6 million training-cost claim, set against what similarly performing LLMs cost to train, made a cheap-to-adapt, weights-only release commercially compelling.
-- **Reproducibility gap** — without training data or algorithms, inherent biases and failure modes cannot be independently verified.
+The **custom-license problem** is where the release label and the license part ways. The [Llama 3.1 license](llama-3-1-community-license) requires a "Built with Llama" notice and withholds the grant from licensees above 700 million monthly active users. [TechCrunch's Kyle Wiggers](open-model-licenses-concerning-restrictions) adds that Llama 3's terms bar using its outputs to improve other models, and that Google's Gemma license lets Google restrict use remotely. [The OSI's 2023 post](osi-meta-llama-2-license-not-open-source) ruled the Llama 2 license not open source under points 5 and 6 of the [Open Source Definition](OpenSourceDefinition). [Its 2025 follow-up](osi-meta-llama-license-still-not-open-source) says Llama 3.x still fails, and that newer terms exclude people in the European Union.
+
+The license terms also carry a regulatory payoff. The European Commission's [guidelines for general-purpose AI providers](eu-gpai-provider-guidelines) exempt models under a free and open-source license from some AI Act duties. An [explainer](eu-ai-act-gpai-guide-open-source-developers) by Hugging Face, Mozilla and Linux Foundation researchers reads the exemption as excluding licenses with such restrictions. The label clash is traced at [the Llama label dispute](llama-open-source-label), and [a cross-camp synthesis](open-source-ai-every-camp-standard) tests which releases pass the stricter bars.
+
+Since 2025 the big releases have moved toward standard grants. [Mistral AI](mistral-small-3) renewed its commitment to Apache 2.0 for general-purpose models in 2025-01. [IEEE Spectrum's Matthew S. Smith](gpt-oss-challenges-meta-open-weight) expects gpt-oss's Apache 2.0 reception to pressure [Meta](Meta) and Alibaba to loosen their terms. [Carl Franzen](meta-muse-glimmer-apache-2-0) calls Muse Glimmer's grant more permissive than Llama's license ever was. Custom terms have not vanished: [Chinmayi Sharma](open-weight-diplomacy-digital-silk-road) reports that the Kimi K3 license makes large hosting businesses negotiate a separate agreement.
+
+The **irreversibility dispute** turns on one fact both sides accept: published weights cannot be withdrawn. [David Evan Harris](open-source-ai-uniquely-dangerous) cites "Llama 2 Uncensored" as proof that safeguards can be stripped, and proposes pausing new unsecured releases. The [Joint Statement on AI Safety and Openness](joint-statement-ai-safety-openness), hosted by [Mozilla](Mozilla), calls openness "an antidote, not a poison." [Sayash Kapoor and 24 co-authors](societal-impact-open-foundation-models) find current research insufficient to characterize open models' marginal misuse risk. The GPAI (Global Partnership on AI) at the OECD (Organisation for Economic Co-operation and Development) proposes that same marginal test in a [joint primer](ai-openness-oecd-gpai-open-weight-models). That GPAI is distinct from the AI Act's general-purpose AI.
+
+The 2026 [Hugging Face](HuggingFace) intrusion gave each side a case: Hugging Face [detected it only with a Chinese open-weights model](openai-hack-open-source-ai-fight) after a closed model refused to help. SaferAI's Henry Papadatos, quoted by [TechCrunch](open-weight-models-frontier-safety-gap), calls that defensive benefit often overstated. He argues that dangerous capabilities should not be "easily accessible by anyone anywhere" and that only "good capabilities" should be. TechCrunch adds that safeguards enforced at an API become unenforceable once someone runs the weights on their own hardware. The full exchange sits at [the open-weights safety dispute](open-weights-safety-tradeoff).
+
+The **distillation charge** arrived with China's rise. [OpenAI's 2026-02-12 memo](openai-deepseek-free-riding-distillation) told a House committee that DeepSeek employees wrote code to pull its outputs through obfuscated routers. [Anthropic's report](anthropic-distillation-campaigns-alibaba-moonshot) attributes 151 million exchanges between 2026-05 and 2026-07 to one Alibaba campaign. White House adviser Michael Kratsios says covert distillation like Moonshot AI's is "aimed at stealing proprietary U.S. technology." These accounts are the accusers' own, and the sources carry no reply from the accused.
+
+Other sources treat distillation as common practice. In [its R1 announcement](deepseek-r1-release), DeepSeek released six distilled models and licensed R1's outputs for distillation, and Meta distilled Muse Glimmer from Muse Spark. The open weights letter calls distillation "a widely used technique for model improvement, evaluation, and validation." It warns policymakers not to "conflate legitimate model-development techniques with misappropriation."
+
+Others dispute how much it explains. [Tom Uren](knives-out-open-weight-ai-models) cites OpenAI's own head of strategic futures, Dean Ball, doubting that distillation explains Kimi K3's performance. The researcher Nathan Lambert, in Uren's account, holds that distillation's impact is overstated. In [R1's peer review](secrets-of-deepseek-r1-landmark-paper), DeepSeek told referees that R1 did not learn by copying OpenAI-generated reasoning examples. By Nature's account it also conceded that its base model, trained on the web, will have ingested AI-generated content already online. The dispute is followed at [the distillation free-riding theme](distillation-free-riding-dispute).
+
+The **policy response** moved from a leak to talk of bans. In 2023 [two senators](senators-question-meta-llama-leak) questioned Meta's "unrestrained and permissive" LLaMA distribution, while every expert VentureBeat quoted defended open release. [NTIA](ntia-open-model-weights-report) later advised against immediately restricting weights.
+
+In 2026 [Amodei](anthropic-position-open-weights-models) answered reports that officials were weighing a ban on U.S. use of Chinese open-weights models, backing chip controls, a distillation crackdown and mandatory testing instead. Uren reads the administration's internal debates as settled: "The Chinese are stealing American intellectual property." Sharma reports it weighing Entity List designations, which would class Moonshot AI as a national-security risk and restrict its imports. She argues the larger contest is over whose models become other countries' base layer, and urges open U.S. models with compute and financing attached.
+
+- **Meta's open-closed swing** — in 2023 [Meta's Joelle Pineau](open-source-ai-llm-access-debate) defended LLaMA's "gated" release as a middle path. [TIME](zuckerberg-intensified-battle-ai-future) read Zuckerberg's 2024 open-source letter as a political move against pending bills, including one in California. [TechCrunch](zuckerberg-superintelligence-not-all-open-source) read Zuckerberg's 2025 letter, saying Meta must be "careful about what we choose to open source," as a turn toward closed frontier models. [Zuckerberg](MarkZuckerberg) then promised to open Muse Spark 1.2 alongside Muse Glimmer.
+- **Fine-tuning cuts both ways** — [Hugging Face's gpt-oss post](welcome-gpt-oss-openai) documents [fine-tuning](FineTuning) support, and Wright says most community improvements come that way. Uren cites research released in 2026-05 showing that safeguards can be removed from open-weight models quickly.
+- **Cost as a driver** — DeepSeek's Nature paper puts R1's own training at about $294,000, on top of roughly $6 million for its base model. [MIT Technology Review](whats-next-chinese-open-source-ai) reports [Moonshot AI's Kimi K2.5](MoonshotAI) near Claude Opus on early benchmarks at about one-seventh the price. [Zuckerberg's letter](open-source-ai-path-forward) claims Llama 3.1 inference at roughly half the cost of closed models.
 
 ## Key Trends & Figures
 
-**Defining releases**
-- 2025-01: [DeepSeek](DeepSeek) R1, MIT-licensed weights, withheld training data.
-- Roughly $6 million reported training cost, a fraction of what similarly performing LLMs cost to train.
+**Major weight releases move from custom terms toward Apache 2.0 and MIT**
+- 2023-07: [Llama 2](llama-2-meta-microsoft) released free for research and commercial use under Meta's own license; [Meta](Meta) reports over 100,000 access requests for Llama 1.
+- 2024-05-29: [Mistral AI](mistral-ai-non-production-license) launches the non-commercial MNPL, with Codestral its first model.
+- 2024-07-23: Llama 3.1 405B, which [Zuckerberg](open-source-ai-path-forward) calls "the first frontier-level open source AI model."
+- 2025-01: [DeepSeek](DeepSeek) [R1](deepseek-r1-release) under MIT; 2025-01-30: [Mistral Small 3](mistral-small-3) (24B) under Apache 2.0.
+- 2025-08-05: [OpenAI](OpenAI)'s [gpt-oss-120b](welcome-gpt-oss-openai) (117B parameters) and gpt-oss-20b (21B) under Apache 2.0.
+- 2026-05-28: the Linux Foundation releases [OpenMDW-1.1](openmdw-1-1-nvidia-adoption), one permissive grant for weights, code, documentation and data; NVIDIA plans to adopt it.
+- 2026-07-27: [Moonshot AI](MoonshotAI)'s Kimi K3 weights, with a separate-agreement clause for large hosts; 2026-08-10: [Muse Glimmer](meta-muse-glimmer-apache-2-0) under Apache 2.0.
 
-**Category framing**
-- 2025-05-19: open weights positioned as an early-stage balance between proprietary and fully open.
-- Distinguished from [OpenSourceAI](OpenSourceAI) by the absence of data information and training code.
+**Open weights spread, led by Chinese models**
+- 2024: Qwen took more than 30% of all [Hugging Face](HuggingFace) model downloads, according to [MIT Technology Review](whats-next-chinese-open-source-ai).
+- By 2025-08-04, Qwen-derived variants were "more than 40%" of new Hugging Face language-model derivatives, and Llama about 15%, per Nathan Lambert's ATOM (American Truly Open Models) project.
+- 2025: more than half of commercially available foundation models are open-weight, per the [OECD and GPAI primer](ai-openness-oecd-gpai-open-weight-models).
+- As of 2025-09, R1 had 10.9 million Hugging Face downloads, the most of any open-weight model there, per [Nature](secrets-of-deepseek-r1-landmark-paper).
 
-**Capability profile**
-- Enables [FineTuning](FineTuning) on user data without retraining from scratch.
-- Blocks full audit, reproduction, and bias inspection.
+**Openness audits rank weights-only releases low**
+- 2023-07: the Radboud team's first table scores 15 nominally open LLMs and ranks Llama 2 second worst, ahead only of ChatGPT ([IEEE Spectrum](llama-chatgpt-not-open-source)).
+- The [FAccT (ACM Conference on Fairness, Accountability, and Transparency) survey](rethinking-open-source-generative-ai) later scores 40 text and 6 text-to-image generators on 14 dimensions.
+- It finds roughly the bottom third of text generators share only weights, and rates only BloomZ as substantially [open source](OpenSourceAI).
+- It places Meta, Google, Cohere, Microsoft and Mistral in the lower ranks, and argues Meta and Mistral drag down average openness because smaller players build on their weights.
+- 2024-10-28: the [OSI](OpenSourceInitiative)'s [Open Source AI Definition (OSAID) 1.0](osi-open-source-ai-definition) launches with [Ai2](Ai2)'s OLMo among the models that passed its validation phase and Llama 2 among those that did not; the OSI says the results are "not certifications of any kind."
+
+**Distillation counts, risk gaps and coalition sizes in 2026**
+- [Anthropic](anthropic-distillation-campaigns-alibaba-moonshot) counts nearly 200 million exchanges in five [distillation](Distillation) campaigns, the Alibaba one spread across 3,500 accounts; the figures rest on Anthropic's attribution alone.
+- The UK AI Security Institute finds leading open-weight models trail frontier models by four to seven months, as [Uren](knives-out-open-weight-ai-models) reports.
+- SaferAI places Z.ai's [GLM-5.2](open-weight-models-frontier-safety-gap) only a few months behind OpenAI and [Anthropic](Anthropic) frontier models on cyber and biology tasks.
+- The [open weights letter](open-weights-american-ai-leadership) counts more than 270 signing organizations by 2026-08-03; the [Joint Statement](joint-statement-ai-safety-openness) links 1821 signatures.
 
 ## Adjacent Domains & Scope
 
-- [Open-Source AI Definition](open-source-ai-definition) — sets the strict standard that open-weights releases deliberately fall short of; this cluster covers the middle ground, not the definitional bar itself.
-- [Licensing & Open-Washing](licensing-open-washing) — covers how license terms and partial releases can blur into open-washing; this cluster covers the weights-release model that such labeling is often applied to.
+- [Open-Source AI Definition](open-source-ai-definition) — sets the OSI standard, hosts the training-data dispute that weights-only releases fall short of, and carries the open-washing charge. This cluster covers the vendor releases those standards and charges apply to, with their licenses, their risk and the U.S.–China contest over them.
+- [Open-Model Governance](open-model-governance) — covers the rules and stewards around open models: the [EU AI Act](EUAIAct)'s open-source exemption, the [OpenMDW](OpenMDW) license and the [Linux Foundation](LinuxFoundation), and fully open builders and hosts such as Hugging Face, Ai2 and EleutherAI. This cluster touches those rules only where they bear on a particular release's license.
 
 <!-- AUTO:MEMBERS BEGIN -->
 ## Key Members (auto-extracted, top 15 by intra-cluster connectivity)
 
-**Entities** (1)
+**Entities** (6)
+- [Meta](Meta)
+- [OpenAI](OpenAI)
 - [DeepSeek](DeepSeek)
+- [Anthropic](Anthropic)
+- [MistralAI](MistralAI)
+- [MoonshotAI](MoonshotAI)
 
-**Concepts** (2)
+**Concepts** (5)
 - [OpenWeights](OpenWeights)
+- [ModelLicensing](ModelLicensing)
+- [Distillation](Distillation)
 - [FineTuning](FineTuning)
+- [AISafety](AISafety)
 <!-- AUTO:MEMBERS END -->
 
 <!-- AUTO:SOURCES BEGIN -->
 ## Sources
 
-1 total — see [Open Weights catalog](catalog-open-weights).
+51 total — see [Open Weights catalog](catalog-open-weights).
 
-Top 1 by weight:
-- [open-source-ai-models-how-open](open-source-ai-models-how-open) _(w=0.43)_
+Top 15 by weight:
+- [beyond-deepseek-china-open-weight-ecosystem](beyond-deepseek-china-open-weight-ecosystem) _(w=1.00)_
+- [open-weight-diplomacy-digital-silk-road](open-weight-diplomacy-digital-silk-road) _(w=1.00)_
+- [anthropic-distillation-campaigns-alibaba-moonshot](anthropic-distillation-campaigns-alibaba-moonshot) _(w=1.00)_
+- [anthropic-position-open-weights-models](anthropic-position-open-weights-models) _(w=1.00)_
+- [openai-deepseek-free-riding-distillation](openai-deepseek-free-riding-distillation) _(w=1.00)_
+- [llama-3-1-community-license](llama-3-1-community-license) _(w=1.00)_
+- [societal-impact-open-foundation-models](societal-impact-open-foundation-models) _(w=1.00)_
+- [whats-next-chinese-open-source-ai](whats-next-chinese-open-source-ai) _(w=0.90)_
+- [deepseek-r1-release](deepseek-r1-release) _(w=0.86)_
+- [ai-openness-oecd-gpai-open-weight-models](ai-openness-oecd-gpai-open-weight-models) _(w=0.86)_
+- [knives-out-open-weight-ai-models](knives-out-open-weight-ai-models) _(w=0.83)_
+- [llama-2-meta-microsoft](llama-2-meta-microsoft) _(w=0.83)_
+- [open-source-ai-path-forward](open-source-ai-path-forward) _(w=0.83)_
+- [openai-hack-open-source-ai-fight](openai-hack-open-source-ai-fight) _(w=0.83)_
+- [senators-question-meta-llama-leak](senators-question-meta-llama-leak) _(w=0.83)_
 <!-- AUTO:SOURCES END -->
 
