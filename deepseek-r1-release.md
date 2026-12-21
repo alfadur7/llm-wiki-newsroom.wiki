@@ -4,7 +4,7 @@
 
 ## Summary
 
-In its own release announcement, [DeepSeek](DeepSeek) presents DeepSeek-R1 as a "fully open-source" reasoning model whose code and weights are released under the MIT License, and claims performance on par with OpenAI-o1 on math, code, and reasoning tasks. The announcement also releases six smaller models distilled from R1 and states that R1's API outputs may now be used for [fine-tuning](FineTuning) and distillation. It lists API pricing and credits large-scale reinforcement learning in post-training for the performance gains. The page is a vendor announcement: it does not say whether the training data is released, and external assessment of its "open-source" label — the wiki's [Hunton primer](open-source-ai-models-how-open) classifies R1 as [open weights](OpenWeights) — is outside this raw's scope.
+In its own release announcement, [DeepSeek](DeepSeek) presents DeepSeek-R1 as a "fully open-source" reasoning model whose code and weights are released under the MIT License, and claims performance on par with OpenAI-o1 on math, code, and reasoning tasks. The announcement also releases six smaller models distilled from R1 and states that R1's API outputs may now be used for [fine-tuning](FineTuning) and distillation. It lists API pricing and credits large-scale reinforcement learning in post-training for the performance gains. The page is a vendor announcement: it does not say whether the training data is released, and it includes no external assessment of its "open-source" label — the wiki's [Hunton primer](open-source-ai-models-how-open) classifies R1 as [open weights](OpenWeights).
 
 ## Key Claims
 
